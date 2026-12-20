@@ -1,23 +1,25 @@
 # Cybersecurity Labs
 
-A growing portfolio of hands-on cybersecurity learning through TryHackMe and authorized lab environments.
+I use this portfolio to connect my TryHackMe studies with practical work on Windows Server and Ubuntu Server.
 
-## Learning roadmap
+## TryHackMe progress
 
-| Area | Documentation status |
-|---|---|
-| Cybersecurity fundamentals | Planned |
-| Networking | Planned |
-| Linux and Windows fundamentals | Planned |
-| Cryptography | Planned |
-| Offensive security | Planned |
-| Defensive security | Planned |
-| Web security | Planned |
-| SOC operations | Planned |
-| Digital forensics | Planned |
+| Learning path | Status | Notes |
+|---|---|---|
+| Pre Security | Completed | [DNS, HTTPS and network troubleshooting](01-Pre-Security/README.md) |
+| Cyber Security 101 | In progress | [Linux Fundamentals](03-Linux-Fundamentals/README.md) |
 
-## Lab documentation
-Each entry will describe learning objectives, technical concepts, tools, practical observations, and lessons learned. Entries will be added as learning is documented; roadmap items do not imply completion.
+### Linux Fundamentals · 3/3 rooms completed
+
+- [x] Linux Fundamentals Part 1
+- [x] Linux Fundamentals Part 2
+- [x] Linux Fundamentals Part 3
+
+**From the lab** · [Why an inactive SSH service can still accept connections through systemd](03-Linux-Fundamentals/README.md#practical-example-from-my-ubuntu-server-lab)
+
+## Further topics to document
+
+Networking, Windows fundamentals, cryptography, offensive and defensive security, web security, SOC operations and digital forensics.
 
 ## Responsible practice
 All testing is limited to authorized environments. This repository contains original learning notes and does not publish flags, restricted answers, credentials, or proprietary training material.
